@@ -58,7 +58,7 @@ The design uses a continuously running fast counter, sampled by the user's async
 The project was developed for the **Xilinx Arty A7-50T FPGA Development Board**.
 
 ## Inputs:
- * 50 MHz system clock
+ * 100 MHz system clock
  * Push button
  * Slide switch
 
